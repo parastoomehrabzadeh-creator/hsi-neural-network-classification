@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large local data
+data/*
+data_npz/*
+data_3d_npz/*
+preprocessed_data/*
+!data/.gitkeep
+!data_npz/.gitkeep
+!data_3d_npz/.gitkeep
+!preprocessed_data/.gitkeep
+
+# Generated results and models
+results/*
+models/*
+!results/.gitkeep
+!models/.gitkeep
+
+# Model/data artifacts
+*.pkl
+*.npz
+*.npy
+*.dat
+*.hdr
+*.keras
+*.h5
+*.joblib
+*.pt
+*.pth
+
+# System files
+.DS_Store
+Thumbs.db
