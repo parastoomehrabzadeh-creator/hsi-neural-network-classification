@@ -1,0 +1,24 @@
+{
+  "source": "Reported from the original uploaded notebook outputs; not re-executed because the dataset was not included.",
+  "fully_connected": {
+    "threshold": 0.5,
+    "sensitivity": 0.94775390625,
+    "specificity": 0.052001953125,
+    "f1_score": 0.6545822443301577,
+    "roc_auc": 0.5009258621268802,
+    "interpretation": "Near-random ROC-AUC; high sensitivity caused by predicting many positives."
+  },
+  "conv1d": {
+    "observation": "Validation accuracy and AUC stayed around 0.50 in the notebook output.",
+    "interpretation": "No meaningful discrimination in the reported run."
+  },
+  "conv3d": {
+    "threshold": 0.5,
+    "sensitivity": 0.0,
+    "specificity": 1.0,
+    "f1_score": 0.0,
+    "roc_auc": 0.5052648250947327,
+    "notebook_val_accuracy_epoch_3": 0.9591,
+    "interpretation": "High validation accuracy was misleading; at the evaluated threshold the model predicted only the negative class."
+  }
+}
